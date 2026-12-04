@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout · Northwind Coffee</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="checkout">
+    <h1>Checkout</h1>
+    <ul class="items">
+      <li><span>House Blend, 1 kg</span><span>$32.00</span></li>
+      <li><span>Ceramic Pour-Over</span><span>$28.00</span></li>
+    </ul>
+
+    <form id="coupon-form" class="coupon" novalidate>
+      <label for="coupon">Coupon code</label>
+      <div class="row">
+        <input id="coupon" name="coupon" autocomplete="off" placeholder="e.g. SAVE10" />
+        <button id="apply-coupon" type="submit">Apply coupon</button>
+      </div>
+      <p id="coupon-message" role="status" aria-live="polite"></p>
+    </form>
+
+    <dl class="totals">
+      <div><dt>Subtotal</dt><dd id="subtotal">$60.00</dd></div>
+      <div><dt>Discount</dt><dd id="discount">–$0.00</dd></div>
+      <div class="total"><dt>Total</dt><dd id="total">$60.00</dd></div>
+    </dl>
+    <button class="pay" type="button">Pay now</button>
+  </main>
+
+  <script src="/analytics.js"></script>
+  <script src="/checkout.js"></script>
+</body>
+</html>

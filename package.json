@@ -1,0 +1,16 @@
+{
+  "name": "checkout-demo",
+  "version": "1.0.0",
+  "description": "Demo checkout page with a mobile Safari coupon bug",
+  "scripts": {
+    "start": "node server.js",
+    "test": "playwright test",
+    "test:safari": "playwright test --project=\"Mobile Safari\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
