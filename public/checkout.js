@@ -20,7 +20,10 @@ form.addEventListener('submit', async (event) => {
   event.preventDefault();
   const code = input.value.trim();
 
-  trackEvent('coupon_apply_clicked', { code });
+  // Analytics must never block checkout (the script may be missing or blocked).
+  try {
+    window.trackEvent?.('coupon_apply_clicked', { code });
+  } catch {}
 
   if (!code) return showMessage('Enter a coupon code.', 'err');
 
